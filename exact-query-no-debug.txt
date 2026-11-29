@@ -1,0 +1,518 @@
+﻿2026-11-29T17:05:59.094639Z  INFO victory_gpu::host: 13.0 fps, 76.9 ms/frame (0.8 preparing: copies 0.0 ms 0.0 MB, textures 0.0 ms 0.0 MB; 3.4 on 
+the GPU; 1.9 copying back 0.0 MB), 1 draws/frame, dropped 0 without a host pipeline (0 being made) and 0 indirect; 0 root-view slots/frame
+2026-11-29T17:05:59.097257Z  INFO victory_gpu::copystat: copies per frame: 3.0 submissions; 0 title copies 0.0 MB; 3 refreshes 0.0 MB, 0 skipped 0.0 
+MB; 0 runs 0.0 ms; 0 queries 0.00 ms, moves 0.00 ms, 0.00 MB unmapped; 14780 page faults; 1 watches 0.00 ms, 0.0 MB checked, 0.0 MB unchanged; 0.0 fallbacks (0.0 ms); 3 guard 
+faults; textures 0.0 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 0.0 ms; copied whole (not tracked) 0.0 
+MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 381 preparing, 453 copying back; 0 tracked pages marked through another mapping; guards: 0.02 ms in the handler, 3 protect 
+calls for 8 pages, 3 pages opened; 2 tracked pages written (1 of them the frame before too); change checks: 0.0 ms asking for other mappings, 0.0 ms waiting for the guard lock; 
+preparing: 0.0 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 0.0 ms, work 0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 0.0 ms, title 
+memory 0.0 ms; heap texture uploads 0.1 ms, state preludes 0.0 ms, heap slots the title copied 0.3 ms (15561 slots), title threads waiting to write views 4.7 ms; copying back 
+compared 0.0 MB          in 0.0 ms; marked pages: 0 compared, 0.0 MB written back in 0.0 ms, 0 kept the title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing 
+saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 0 saved; refreshes under running work: 0 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 
+stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; working set 6188 MB, 81 hard faults
+2026-11-29T17:05:59.210409Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 0.0 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 0.0, refresh with changes 0.0, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:04.129773Z  INFO victory_gpu::host: 30.0 fps, 33.3 ms/frame (5.7 preparing: copies 0.0 ms 0.1 MB, textures 6.8 ms 12.7 MB; 19.5 on 
+the GPU; 2.4 copying back 0.0 MB), 4 draws/frame, dropped 0 without a host pipeline (0 being made) and 0 indirect; 0 root-view slots/frame
+2026-11-29T17:06:04.133414Z  INFO victory_gpu::copystat: copies per frame: 3.0 submissions; 0 title copies 0.0 MB; 19 refreshes 6.8 MB, 0 skipped 
+0.0 MB; 0 runs 0.0 ms; 0 queries 0.00 ms, moves 0.47 ms, 0.00 MB unmapped; 1935 page faults; 3 watches 0.01 ms, 1.5 MB checked, 1.3 MB unchanged; 0.0 fallbacks (0.0 ms); 66 guard 
+faults; textures 4.4 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 0.4 ms; copied whole (not tracked) 0.0 
+MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 1263 preparing, 57 copying back; 69 tracked pages marked through another mapping; guards: 1.35 ms in the handler, 137 protect 
+calls for 202 pages, 194 pages opened; 66 tracked pages written (1 of them the frame before too); change checks: 0.4 ms asking for other mappings, 0.4 ms waiting for the guard lock; 
+preparing: 0.0 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 0.0 ms, work 0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 0.0 ms, title 
+memory 0.0 ms; heap texture uploads 1.9 ms, state preludes 0.0 ms, heap slots the title copied 0.0 ms (4220 slots), title threads waiting to write views 0.0 ms; copying back 
+compared 0.0 MB          in 0.0 ms; marked pages: 0 compared, 0.0 MB written back in 0.0 ms, 0 kept the title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing 
+saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 0 saved; refreshes under running work: 0 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 
+stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; working set 6539 MB, 0 hard faults
+2026-11-29T17:06:04.136932Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 0.0 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 0.0, refresh with changes 0.0, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:09.261475Z  INFO victory_gpu::host: 30.0 fps, 33.3 ms/frame (4.6 preparing: copies 0.0 ms 0.1 MB, textures 6.2 ms 12.7 MB; 18.9 on 
+the GPU; 2.0 copying back 0.0 MB), 4 draws/frame, dropped 0 without a host pipeline (0 being made) and 0 indirect; 0 root-view slots/frame
+2026-11-29T17:06:09.264011Z  INFO victory_gpu::copystat: copies per frame: 3.0 submissions; 0 title copies 0.0 MB; 14 refreshes 1.4 MB, 0 skipped 
+0.0 MB; 0 runs 0.0 ms; 0 queries 0.00 ms, moves 1.17 ms, 0.00 MB unmapped; 3302 page faults; 3 watches 0.01 ms, 1.4 MB checked, 1.3 MB unchanged; 0.0 fallbacks (0.0 ms); 197 guard 
+faults; textures 12.7 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 1.1 ms; copied whole (not tracked) 
+0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 3158 preparing, 13 copying back; 196 tracked pages marked through another mapping; guards: 3.09 ms in the handler, 395 
+protect calls for 587 pages, 587 pages opened; 197 tracked pages written (1 of them the frame before too); change checks: 1.0 ms asking for other mappings, 1.0 ms waiting for the 
+guard lock; preparing: 0.0 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 0.0 ms, work 0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 0.0 ms, 
+title memory 0.0 ms; heap texture uploads 3.7 ms, state preludes 0.0 ms, heap slots the title copied 0.0 ms (4256 slots), title threads waiting to write views 0.0 ms; copying back 
+compared 0.0 MB          in 0.0 ms; marked pages: 0 compared, 0.0 MB written back in 0.0 ms, 0 kept the title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing 
+saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 0 saved; refreshes under running work: 0 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 
+stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; working set 6614 MB, 0 hard faults
+2026-11-29T17:06:09.266284Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 0.0 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 0.0, refresh with changes 0.0, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:14.300163Z  INFO victory_gpu::host: 29.8 fps, 33.5 ms/frame (4.6 preparing: copies 0.0 ms 0.1 MB, textures 6.1 ms 12.7 MB; 19.0 on 
+the GPU; 1.9 copying back 0.0 MB), 4 draws/frame, dropped 0 without a host pipeline (0 being made) and 0 indirect; 0 root-view slots/frame
+2026-11-29T17:06:14.302878Z  INFO victory_gpu::copystat: copies per frame: 3.0 submissions; 0 title copies 0.0 MB; 14 refreshes 1.4 MB, 0 skipped 
+0.0 MB; 0 runs 0.0 ms; 0 queries 0.00 ms, moves 1.20 ms, 0.00 MB unmapped; 3137 page faults; 3 watches 0.01 ms, 1.4 MB checked, 1.3 MB unchanged; 0.0 fallbacks (0.0 ms); 197 guard 
+faults; textures 12.7 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 1.1 ms; copied whole (not tracked) 
+0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 3130 preparing, 0 copying back; 195 tracked pages marked through another mapping; guards: 3.04 ms in the handler, 395 
+protect calls for 587 pages, 587 pages opened; 197 tracked pages written (1 of them the frame before too); change checks: 1.0 ms asking for other mappings, 1.0 ms waiting for the 
+guard lock; preparing: 0.0 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 0.0 ms, work 0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 0.0 ms, 
+title memory 0.0 ms; heap texture uploads 3.7 ms, state preludes 0.0 ms, heap slots the title copied 0.0 ms (4096 slots), title threads waiting to write views 0.0 ms; copying back 
+compared 0.0 MB          in 0.0 ms; marked pages: 0 compared, 0.0 MB written back in 0.0 ms, 0 kept the title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing 
+saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 0 saved; refreshes under running work: 0 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 
+stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; working set 6614 MB, 0 hard faults
+2026-11-29T17:06:14.305333Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 0.0 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 0.0, refresh with changes 0.0, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:19.361968Z  INFO victory_gpu::host: 30.0 fps, 33.3 ms/frame (1.1 preparing: copies 0.0 ms 0.1 MB, textures 0.0 ms 0.0 MB; 9.2 on 
+the GPU; 1.9 copying back 0.0 MB), 9 draws/frame, dropped 0 without a host pipeline (0 being made) and 0 indirect; 0 root-view slots/frame
+2026-11-29T17:06:19.364530Z  INFO victory_gpu::copystat: copies per frame: 3.0 submissions; 0 title copies 0.0 MB; 16 refreshes 4.1 MB, 0 skipped 
+0.0 MB; 0 runs 0.0 ms; 0 queries 0.00 ms, moves 0.78 ms, 0.00 MB unmapped; 2740 page faults; 3 watches 0.01 ms, 1.5 MB checked, 1.3 MB unchanged; 0.0 fallbacks (0.0 ms); 123 guard 
+faults; textures 8.0 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 0.7 ms; copied whole (not tracked) 0.0 
+MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 2004 preparing, 39 copying back; 128 tracked pages marked through another mapping; guards: 2.04 ms in the handler, 249 protect 
+calls for 369 pages, 363 pages opened; 124 tracked pages written (1 of them the frame before too); change checks: 0.6 ms asking for other mappings, 0.6 ms waiting for the guard 
+lock; preparing: 0.0 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 0.0 ms, work 0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 0.0 ms, title 
+memory 0.0 ms; heap texture uploads 2.4 ms, state preludes 0.0 ms, heap slots the title copied 0.1 ms (5493 slots), title threads waiting to write views 0.0 ms; copying back 
+compared 0.0 MB          in 0.0 ms; marked pages: 0 compared, 0.0 MB written back in 0.0 ms, 0 kept the title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing 
+saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 0 saved; refreshes under running work: 0 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 
+stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; working set 7014 MB, 0 hard faults
+2026-11-29T17:06:19.367166Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 0.0 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 0.0, refresh with changes 0.0, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:24.467697Z  INFO victory_gpu::host: 29.8 fps, 33.6 ms/frame (0.8 preparing: copies 0.0 ms 0.1 MB, textures 0.0 ms 0.0 MB; 8.5 on 
+the GPU; 1.8 copying back 0.0 MB), 9 draws/frame, dropped 0 without a host pipeline (0 being made) and 0 indirect; 0 root-view slots/frame
+2026-11-29T17:06:24.470319Z  INFO victory_gpu::copystat: copies per frame: 3.0 submissions; 0 title copies 0.0 MB; 19 refreshes 8.2 MB, 0 skipped 
+0.0 MB; 0 runs 0.0 ms; 0 queries 0.00 ms, moves 0.01 ms, 0.00 MB unmapped; 539 page faults; 3 watches 0.00 ms, 1.6 MB checked, 1.4 MB unchanged; 0.0 fallbacks (0.0 ms); 3 guard 
+faults; textures 0.0 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 0.0 ms; copied whole (not tracked) 0.0 
+MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 19 preparing, 28 copying back; 0 tracked pages marked through another mapping; guards: 0.01 ms in the handler, 3 protect calls 
+for 3 pages, 3 pages opened; 2 tracked pages written (1 of them the frame before too); change checks: 0.0 ms asking for other mappings, 0.0 ms waiting for the guard lock; preparing: 
+0.0 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 0.0 ms, work 0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 0.0 ms, title memory 0.0 ms; 
+heap texture uploads 0.0 ms, state preludes 0.0 ms, heap slots the title copied 0.0 ms (6144 slots), title threads waiting to write views 0.0 ms; copying back compared 0.0 MB        
+  in 0.0 ms; marked pages: 0 compared, 0.0 MB written back in 0.0 ms, 0 kept the title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 
+0.0 first written unarmed, 0.0 changed untold, 0.0 other), 0 saved; refreshes under running work: 0 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh 
+steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; working set 7347 MB, 0 hard faults
+2026-11-29T17:06:24.473022Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 0.0 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 0.0, refresh with changes 0.0, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:29.942725Z  INFO victory_gpu::host: 28.6 fps, 34.9 ms/frame (7.4 preparing: copies 6.1 ms 12.0 MB, textures 0.0 ms 0.0 MB; 8.4 on 
+the GPU; 3.4 copying back 0.0 MB), 10 draws/frame, dropped 0 without a host pipeline (0 being made) and 0 indirect; 0 root-view slots/frame
+2026-11-29T17:06:29.946134Z  INFO victory_gpu::copystat: copies per frame: 3.0 submissions; 7 title copies 0.1 MB; 36 refreshes 10.4 MB, 0 skipped 
+0.0 MB; 0 runs 0.0 ms; 0 queries 0.00 ms, moves 1.69 ms, 2.01 MB unmapped; 12384 page faults; 46 watches 0.68 ms, 16.5 MB checked, 6.5 MB unchanged; 0.0 fallbacks (0.0 ms); 25 guard 
+faults; textures 0.1 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 0.6 ms; copied whole (not tracked) 0.0 
+MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 3335 preparing, 942 copying back; 470 tracked pages marked through another mapping; guards: 1.00 ms in the handler, 256 protect 
+calls for 416 pages, 92 pages opened; 237 tracked pages written (63 of them the frame before too); change checks: 0.4 ms asking for other mappings, 0.0 ms waiting for the guard 
+lock; preparing: 2.5 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 0.6 ms, work 0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 0.0 ms, title 
+memory 0.0 ms; heap texture uploads 0.1 ms, state preludes 0.0 ms, heap slots the title copied 1.4 ms (28403 slots), title threads waiting to write views 2.5 ms; copying back 
+compared 0.0 MB          in 0.0 ms; marked pages: 0 compared, 0.0 MB written back in 0.0 ms, 0 kept the title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing 
+saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 0 saved; refreshes under running work: 0 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 
+stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; working set 11818 MB, 0 hard faults
+2026-11-29T17:06:29.953648Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 0.0 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 0.0, refresh with changes 0.0, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:35.993158Z  INFO victory_gpu::host: 1.5 fps, 666.4 ms/frame (340.7 preparing: copies 140.9 ms 295.8 MB, textures 188.9 ms 173.9 MB; 
+403.8 on the GPU; 99.3 copying back 0.0 MB), 1314 draws/frame, dropped 0 without a host pipeline (0 being made) and 0 indirect; 23 root-view slots/frame
+2026-11-29T17:06:35.999419Z  INFO victory_gpu::copystat: copies per frame: 3.4 submissions; 17 title copies 0.1 MB; 355 refreshes 240.8 MB, 0 
+skipped 0.0 MB; 10 runs 0.0 ms; 0 queries 0.00 ms, moves 6.96 ms, 26.91 MB unmapped; 30405 page faults; 283 watches 9.15 ms, 446.5 MB checked, 401.3 MB unchanged; 12.4 fallbacks 
+(7.3 ms); 133 guard faults; textures 16.6 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 9.1 ms; copied 
+whole (not tracked) 0.0 MB in 0.0 ms; snapshots 59.8 MB in 10.6 ms; page faults 22861 preparing, 1654 copying back; 588 tracked pages marked through another mapping; guards: 14.39 
+ms in the handler, 671 protect calls for 1531 pages, 354 pages opened; 374 tracked pages written (48 of them the frame before too); change checks: 5.9 ms asking for other mappings, 
+0.7 ms waiting for the guard lock; preparing: 15.9 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 3.0 ms, work 0.0 ms, GPU writes 20.3 ms, 
+textures 0.0 ms, heaps 0.1 ms, title memory 0.1 ms; heap texture uploads 7.1 ms, state preludes 0.0 ms, heap slots the title copied 2.7 ms (65195 slots), title threads waiting to 
+write views 14.0 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 18 compared, 0.8 MB written back in 1.2 ms, 0 kept the title's (0.0 armed, 0.0 declared, 0.0 
+written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 3 saved; refreshes under running work: 0 pages by bytes (0.00 
+MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; working set 16134 MB, 
+0 hard faults
+2026-11-29T17:06:36.011496Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 5.2 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 0.1, refresh with changes 0.0, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:42.513873Z  INFO victory_gpu::host: 1.8 fps, 567.0 ms/frame (280.2 preparing: copies 313.8 ms 300.8 MB, textures 26.3 ms 6.2 MB; 
+794.8 on the GPU; 90.8 copying back 0.0 MB), 1694 draws/frame, dropped 1 without a host pipeline (0 being made) and 0 indirect; 389 root-view slots/frame
+2026-11-29T17:06:42.538582Z  INFO victory_gpu::copystat: copies per frame: 20.5 submissions; 54 title copies 0.3 MB; 10958 refreshes 10521.7 MB, 0 
+skipped 0.0 MB; 116 runs 0.0 ms; 0 queries 0.00 ms, moves 39.20 ms, 60.42 MB unmapped; 60989 page faults; 3260 watches 108.04 ms, 5190.9 MB checked, 4918.9 MB unchanged; 83.6 
+fallbacks (40.5 ms); 1086 guard faults; textures 103.0 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 82.8 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 35854 preparing, 11405 copying back; 2753 tracked pages marked through another mapping; 
+guards: 211.77 ms in the handler, 5266 protect calls for 7761 pages, 5716 pages opened; 2651 tracked pages written (1378 of them the frame before too); change checks: 34.9 ms asking 
+for other mappings, 45.4 ms waiting for the guard lock; preparing: 143.1 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 111.4 ms, work 0.0 ms, 
+GPU writes 0.0 ms, textures 0.0 ms, heaps 2.2 ms, title memory 5.0 ms; heap texture uploads 47.6 ms, state preludes 2.0 ms, heap slots the title copied 18.9 ms (502101 slots), title 
+threads waiting to write views 182.8 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 871 compared, 36.4 MB written back in 47.8 ms, 1 kept the title's (0.0 armed, 
+0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.8 first written unarmed, 0.0 changed untold, 0.0 other), 157 saved; refreshes under running work: 2 
+pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; 
+working set 17064 MB, 0 hard faults
+2026-11-29T17:06:42.553464Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 215.5 ms waiting; first conflict: copy 0.2, fill 0.0, 
+refresh of an unchanged copy 8.2, refresh with changes 1.0, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:48.472330Z  INFO victory_gpu::host: 2.2 fps, 458.3 ms/frame (200.0 preparing: copies 190.7 ms 284.5 MB, textures 125.1 ms 60.6 MB; 
+942.4 on the GPU; 98.4 copying back 0.0 MB), 2148 draws/frame, dropped 1 without a host pipeline (0 being made) and 0 indirect; 560 root-view slots/frame
+2026-11-29T17:06:48.487391Z  INFO victory_gpu::copystat: copies per frame: 19.9 submissions; 97 title copies 0.4 MB; 12340 refreshes 10769.5 MB, 0 
+skipped 0.0 MB; 121 runs 0.0 ms; 0 queries 0.00 ms, moves 44.02 ms, 93.90 MB unmapped; 59245 page faults; 3916 watches 53.39 ms, 6610.9 MB checked, 6269.8 MB unchanged; 92.8 
+fallbacks (59.7 ms); 1390 guard faults; textures 102.0 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 45.3 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 46095 preparing, 6354 copying back; 3546 tracked pages marked through another mapping; 
+guards: 332.76 ms in the handler, 6368 protect calls for 9330 pages, 6970 pages opened; 2906 tracked pages written (1260 of them the frame before too); change checks: 22.6 ms asking 
+for other mappings, 31.1 ms waiting for the guard lock; preparing: 98.8 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 67.4 ms, work 0.0 ms, GPU 
+writes 0.0 ms, textures 0.0 ms, heaps 2.5 ms, title memory 1.7 ms; heap texture uploads 61.7 ms, state preludes 1.9 ms, heap slots the title copied 29.6 ms (576853 slots), title 
+threads waiting to write views 164.6 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 695 compared, 25.9 MB written back in 60.4 ms, 0 kept the title's (0.1 armed, 
+0.1 declared, 0.0 written by other running work; nothing saved as 0.1 retaken, 0.3 first written unarmed, 0.0 changed untold, 0.0 other), 140 saved; refreshes under running work: 8 
+pages by bytes (0.01 MB written), 0.25 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.25, title-memory steps 0.00); 0 heap unordered ranges handled as written; 
+working set 18104 MB, 0 hard faults
+2026-11-29T17:06:48.595787Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 130.6 ms waiting; first conflict: copy 0.2, fill 0.0, 
+refresh of an unchanged copy 6.7, refresh with changes 1.3, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:53.914883Z  INFO victory_gpu::host: 1.7 fps, 587.5 ms/frame (279.7 preparing: copies 295.2 ms 392.8 MB, textures 90.8 ms 29.3 MB; 
+553.6 on the GPU; 100.2 copying back 0.0 MB), 2126 draws/frame, dropped 3 without a host pipeline (0 being made) and 0 indirect; 502 root-view slots/frame
+2026-11-29T17:06:53.920757Z  INFO victory_gpu::copystat: copies per frame: 20.0 submissions; 93 title copies 0.4 MB; 12604 refreshes 11726.5 MB, 0 
+skipped 0.0 MB; 126 runs 0.0 ms; 0 queries 0.00 ms, moves 46.61 ms, 66.06 MB unmapped; 55611 page faults; 4912 watches 118.41 ms, 7551.0 MB checked, 7160.0 MB unchanged; 53.4 
+fallbacks (13.1 ms); 1426 guard faults; textures 40.7 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 122.5 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 29917 preparing, 5067 copying back; 3403 tracked pages marked through another mapping; 
+guards: 271.77 ms in the handler, 6550 protect calls for 8641 pages, 7352 pages opened; 3363 tracked pages written (1443 of them the frame before too); change checks: 59.5 ms asking 
+for other mappings, 90.9 ms waiting for the guard lock; preparing: 170.9 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 96.0 ms, work 0.0 ms, 
+GPU writes 0.0 ms, textures 0.0 ms, heaps 2.5 ms, title memory 3.7 ms; heap texture uploads 70.7 ms, state preludes 1.7 ms, heap slots the title copied 37.6 ms (659200 slots), title 
+threads waiting to write views 201.3 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 790 compared, 31.3 MB written back in 85.4 ms, 0 kept the title's (0.0 armed, 
+0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 171 saved; refreshes under running work: 8 
+pages by bytes (0.02 MB written), 0.50 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.50, title-memory steps 0.00); 0 heap unordered ranges handled as written; 
+working set 17800 MB, 1 hard faults
+2026-11-29T17:06:53.933581Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 176.3 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 8.0, refresh with changes 1.4, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:06:59.556467Z  INFO victory_gpu::host: 1.6 fps, 626.4 ms/frame (291.3 preparing: copies 236.9 ms 396.6 MB, textures 119.4 ms 150.0 MB; 
+808.1 on the GPU; 138.3 copying back 0.0 MB), 4339 draws/frame, dropped 3 without a host pipeline (0 being made) and 0 indirect; 430 root-view slots/frame
+2026-11-29T17:06:59.562187Z  INFO victory_gpu::copystat: copies per frame: 19.2 submissions; 72 title copies 0.4 MB; 10642 refreshes 10618.0 MB, 0 
+skipped 0.0 MB; 115 runs 0.0 ms; 0 queries 0.00 ms, moves 41.01 ms, 48.61 MB unmapped; 52021 page faults; 3952 watches 67.84 ms, 6377.5 MB checked, 6051.5 MB unchanged; 50.5 
+fallbacks (18.1 ms); 1229 guard faults; textures 61.4 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 70.1 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 35695 preparing, 6223 copying back; 2987 tracked pages marked through another mapping; 
+guards: 266.51 ms in the handler, 5398 protect calls for 7621 pages, 5519 pages opened; 2867 tracked pages written (1345 of them the frame before too); change checks: 25.9 ms asking 
+for other mappings, 16.2 ms waiting for the guard lock; preparing: 109.4 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 45.7 ms, work 0.0 ms, 
+GPU writes 0.0 ms, textures 0.0 ms, heaps 2.3 ms, title memory 1.9 ms; heap texture uploads 32.4 ms, state preludes 2.0 ms, heap slots the title copied 39.7 ms (650705 slots), title 
+threads waiting to write views 185.9 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 888 compared, 36.0 MB written back in 81.5 ms, 0 kept the title's (0.0 armed, 
+0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 147 saved; refreshes under running work: 3 
+pages by bytes (0.00 MB written), 0.18 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.18, title-memory steps 0.00); 0 heap unordered ranges handled as written; 
+working set 18501 MB, 0 hard faults
+2026-11-29T17:06:59.576747Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 172.9 ms waiting; first conflict: copy 0.2, fill 0.0, 
+refresh of an unchanged copy 8.9, refresh with changes 1.8, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:07:04.762027Z  INFO victory_gpu::host: 0.6 fps, 1689.1 ms/frame (997.2 preparing: copies 540.2 ms 535.1 MB, textures 167.6 ms 207.3 
+MB; 1818.2 on the GPU; 387.7 copying back 0.0 MB), 6715 draws/frame, dropped 4 without a host pipeline (0 being made) and 0 indirect; 646 root-view slots/frame
+2026-11-29T17:07:04.769697Z  INFO victory_gpu::copystat: copies per frame: 20.5 submissions; 104 title copies 0.4 MB; 15505 refreshes 13345.4 MB, 0 
+skipped 0.0 MB; 117 runs 0.0 ms; 0 queries 0.00 ms, moves 46.80 ms, 72.75 MB unmapped; 51366 page faults; 3978 watches 151.47 ms, 5594.0 MB checked, 5235.4 MB unchanged; 130.3 
+fallbacks (39.9 ms); 1383 guard faults; textures 116.0 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 
+136.0 ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 36257 preparing, 8256 copying back; 2986 tracked pages marked through another mapping; 
+guards: 365.38 ms in the handler, 6986 protect calls for 9314 pages, 6951 pages opened; 3179 tracked pages written (1745 of them the frame before too); change checks: 71.8 ms asking 
+for other mappings, 57.9 ms waiting for the guard lock; preparing: 196.8 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 63.6 ms, work 0.0 ms, 
+GPU writes 0.0 ms, textures 0.0 ms, heaps 2.5 ms, title memory 2.2 ms; heap texture uploads 64.3 ms, state preludes 2.4 ms, heap slots the title copied 41.6 ms (594603 slots), title 
+threads waiting to write views 309.1 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1265 compared, 61.4 MB written back in 89.6 ms, 1 kept the title's (0.5 
+armed, 0.5 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.5 first written unarmed, 0.0 changed untold, 0.5 other), 170 saved; refreshes under running 
+work: 10 pages by bytes (0.09 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as 
+written; working set 19247 MB, 0 hard faults
+2026-11-29T17:07:04.784561Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 246.2 ms waiting; first conflict: copy 0.8, fill 0.0, 
+refresh of an unchanged copy 10.3, refresh with changes 0.5, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:07:11.012648Z  INFO victory_gpu::host: 0.9 fps, 1170.1 ms/frame (486.1 preparing: copies 469.6 ms 440.1 MB, textures 43.9 ms 13.7 MB; 
+1053.2 on the GPU; 464.2 copying back 0.0 MB), 5184 draws/frame, dropped 4 without a host pipeline (0 being made) and 0 indirect; 641 root-view slots/frame
+2026-11-29T17:07:11.018487Z  INFO victory_gpu::copystat: copies per frame: 19.0 submissions; 72 title copies 0.4 MB; 14766 refreshes 11222.7 MB, 0 
+skipped 0.0 MB; 111 runs 0.0 ms; 0 queries 0.00 ms, moves 57.09 ms, 75.80 MB unmapped; 26130 page faults; 5201 watches 232.56 ms, 6548.3 MB checked, 6054.3 MB unchanged; 90.8 
+fallbacks (18.9 ms); 1310 guard faults; textures 66.7 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 360.5 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 16690 preparing, 3820 copying back; 2631 tracked pages marked through another mapping; 
+guards: 509.17 ms in the handler, 7923 protect calls for 10014 pages, 7058 pages opened; 3226 tracked pages written (1985 of them the frame before too); change checks: 100.0 ms 
+asking for other mappings, 40.6 ms waiting for the guard lock; preparing: 294.1 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 140.9 ms, work 
+0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 2.6 ms, title memory 2.7 ms; heap texture uploads 47.3 ms, state preludes 2.4 ms, heap slots the title copied 47.6 ms (580403 
+slots), title threads waiting to write views 286.8 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1355 compared, 65.7 MB written back in 484.8 ms, 1 kept the 
+title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.8 first written unarmed, 0.0 changed untold, 0.0 other), 162 saved; refreshes 
+under running work: 3 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges 
+handled as written; working set 19447 MB, 0 hard faults
+2026-11-29T17:07:11.031087Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 554.8 ms waiting; first conflict: copy 0.4, fill 0.0, 
+refresh of an unchanged copy 9.4, refresh with changes 0.6, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:07:16.811956Z  INFO victory_gpu::host: 0.6 fps, 1764.3 ms/frame (315.4 preparing: copies 142.0 ms 532.9 MB, textures 310.6 ms 308.2 
+MB; 1967.2 on the GPU; 979.9 copying back 0.0 MB), 6176 draws/frame, dropped 6 without a host pipeline (0 being made) and 0 indirect; 810 root-view slots/frame
+2026-11-29T17:07:16.817262Z  INFO victory_gpu::copystat: copies per frame: 19.0 submissions; 74 title copies 0.4 MB; 20069 refreshes 13509.2 MB, 0 
+skipped 0.0 MB; 112 runs 0.0 ms; 0 queries 0.00 ms, moves 59.73 ms, 106.53 MB unmapped; 64863 page faults; 5194 watches 443.03 ms, 5921.4 MB checked, 5421.0 MB unchanged; 129.5 
+fallbacks (39.9 ms); 1341 guard faults; textures 116.7 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 
+416.6 ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 47310 preparing, 6584 copying back; 3187 tracked pages marked through another mapping; 
+guards: 463.81 ms in the handler, 9186 protect calls for 12120 pages, 7936 pages opened; 3693 tracked pages written (2075 of them the frame before too); change checks: 247.3 ms 
+asking for other mappings, 68.9 ms waiting for the guard lock; preparing: 503.3 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 484.9 ms, work 
+0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 2.7 ms, title memory 6.7 ms; heap texture uploads 74.5 ms, state preludes 2.2 ms, heap slots the title copied 125.4 ms (545792 
+slots), title threads waiting to write views 611.9 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1432 compared, 72.7 MB written back in 91.3 ms, 1 kept the 
+title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 1.0 first written unarmed, 0.0 changed untold, 0.0 other), 166 saved; refreshes 
+under running work: 4 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges 
+handled as written; working set 20040 MB, 0 hard faults
+2026-11-29T17:07:16.831754Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 493.5 ms waiting; first conflict: copy 1.0, fill 0.0, 
+refresh of an unchanged copy 10.0, refresh with changes 0.2, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:07:22.762521Z  INFO victory_gpu::host: 0.8 fps, 1226.6 ms/frame (528.6 preparing: copies 849.3 ms 562.4 MB, textures 48.8 ms 64.1 MB; 
+1275.5 on the GPU; 471.7 copying back 0.0 MB), 1992 draws/frame, dropped 5 without a host pipeline (0 being made) and 0 indirect; 538 root-view slots/frame
+2026-11-29T17:07:22.766913Z  INFO victory_gpu::copystat: copies per frame: 19.5 submissions; 84 title copies 0.4 MB; 18255 refreshes 13109.3 MB, 0 
+skipped 0.0 MB; 111 runs 0.0 ms; 0 queries 0.00 ms, moves 64.04 ms, 107.42 MB unmapped; 66702 page faults; 5231 watches 570.95 ms, 6953.0 MB checked, 6418.7 MB unchanged; 121.0 
+fallbacks (32.0 ms); 1528 guard faults; textures 95.7 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 599.2 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 30427 preparing, 1811 copying back; 3303 tracked pages marked through another mapping; 
+guards: 436.84 ms in the handler, 9487 protect calls for 12126 pages, 8928 pages opened; 4119 tracked pages written (2230 of them the frame before too); change checks: 310.0 ms 
+asking for other mappings, 129.2 ms waiting for the guard lock; preparing: 638.0 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 350.7 ms, work 
+0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 2.8 ms, title memory 11.3 ms; heap texture uploads 81.0 ms, state preludes 2.2 ms, heap slots the title copied 44.4 ms (619008 
+slots), title threads waiting to write views 369.1 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1410 compared, 71.2 MB written back in 249.2 ms, 1 kept the 
+title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 1.0 first written unarmed, 0.0 changed untold, 0.0 other), 170 saved; refreshes 
+under running work: 4 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges 
+handled as written; working set 20160 MB, 0 hard faults
+2026-11-29T17:07:22.782836Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 419.6 ms waiting; first conflict: copy 0.8, fill 0.0, 
+refresh of an unchanged copy 9.2, refresh with changes 0.8, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:07:27.763607Z  INFO victory_gpu::host: 0.5 fps, 2126.9 ms/frame (1070.7 preparing: copies 856.6 ms 664.9 MB, textures 280.2 ms 197.3 
+MB; 2245.1 on the GPU; 732.7 copying back 0.0 MB), 5159 draws/frame, dropped 4 without a host pipeline (0 being made) and 0 indirect; 530 root-view slots/frame
+2026-11-29T17:07:27.770578Z  INFO victory_gpu::copystat: copies per frame: 19.5 submissions; 108 title copies 0.4 MB; 12522 refreshes 10232.3 MB, 0 
+skipped 0.0 MB; 107 runs 0.0 ms; 0 queries 0.00 ms, moves 47.95 ms, 97.34 MB unmapped; 35633 page faults; 5684 watches 313.58 ms, 5785.2 MB checked, 5350.2 MB unchanged; 84.8 
+fallbacks (30.6 ms); 1392 guard faults; textures 61.9 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 344.8 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 25341 preparing, 3523 copying back; 2218 tracked pages marked through another mapping; 
+guards: 668.43 ms in the handler, 8072 protect calls for 10075 pages, 7253 pages opened; 3265 tracked pages written (1759 of them the frame before too); change checks: 153.1 ms 
+asking for other mappings, 119.8 ms waiting for the guard lock; preparing: 368.8 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 75.8 ms, work 
+0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 2.3 ms, title memory 1.9 ms; heap texture uploads 73.2 ms, state preludes 1.8 ms, heap slots the title copied 125.0 ms (675840 
+slots), title threads waiting to write views 466.8 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1209 compared, 57.6 MB written back in 235.2 ms, 0 kept the 
+title's (0.5 armed, 0.5 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.5 other), 155 saved; refreshes 
+under running work: 1 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges 
+handled as written; working set 20345 MB, 0 hard faults
+2026-11-29T17:07:27.784635Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 315.9 ms waiting; first conflict: copy 0.5, fill 0.0, 
+refresh of an unchanged copy 8.8, refresh with changes 0.8, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:07:33.822766Z  INFO victory_gpu::host: 1.5 fps, 648.9 ms/frame (357.5 preparing: copies 293.3 ms 383.6 MB, textures 90.2 ms 34.7 MB; 
+717.7 on the GPU; 88.4 copying back 0.0 MB), 784 draws/frame, dropped 4 without a host pipeline (0 being made) and 0 indirect; 505 root-view slots/frame
+2026-11-29T17:07:33.860628Z  INFO victory_gpu::copystat: copies per frame: 19.0 submissions; 66 title copies 0.4 MB; 14971 refreshes 12266.3 MB, 0 
+skipped 0.0 MB; 115 runs 0.0 ms; 0 queries 0.00 ms, moves 38.95 ms, 74.47 MB unmapped; 26984 page faults; 5638 watches 208.69 ms, 5263.0 MB checked, 4923.6 MB unchanged; 43.0 
+fallbacks (15.8 ms); 1222 guard faults; textures 33.7 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 219.9 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 16552 preparing, 2392 copying back; 2551 tracked pages marked through another mapping; 
+guards: 272.02 ms in the handler, 7254 protect calls for 9071 pages, 7457 pages opened; 3623 tracked pages written (1616 of them the frame before too); change checks: 82.4 ms asking 
+for other mappings, 74.9 ms waiting for the guard lock; preparing: 255.4 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 41.7 ms, work 0.0 ms, 
+GPU writes 0.0 ms, textures 0.0 ms, heaps 2.2 ms, title memory 2.0 ms; heap texture uploads 47.2 ms, state preludes 1.7 ms, heap slots the title copied 103.2 ms (583973 slots), 
+title threads waiting to write views 462.9 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1178 compared, 53.0 MB written back in 139.4 ms, 0 kept the title's 
+(0.0 armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 146 saved; refreshes under 
+running work: 1 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges 
+handled as written; working set 20021 MB, 0 hard faults
+2026-11-29T17:07:33.903101Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 228.9 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 8.7, refresh with changes 1.4, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:07:39.517803Z  INFO victory_gpu::host: 0.7 fps, 1429.1 ms/frame (853.5 preparing: copies 803.2 ms 476.5 MB, textures 77.8 ms 31.7 MB; 
+846.9 on the GPU; 298.4 copying back 0.0 MB), 1114 draws/frame, dropped 4 without a host pipeline (0 being made) and 0 indirect; 168 root-view slots/frame
+2026-11-29T17:07:39.522004Z  INFO victory_gpu::copystat: copies per frame: 18.0 submissions; 93 title copies 0.4 MB; 7609 refreshes 7217.0 MB, 0 
+skipped 0.0 MB; 104 runs 0.0 ms; 0 queries 0.00 ms, moves 56.56 ms, 159.39 MB unmapped; 49040 page faults; 6496 watches 516.89 ms, 8050.3 MB checked, 7518.2 MB unchanged; 121.0 
+fallbacks (34.6 ms); 1541 guard faults; textures 45.0 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 552.0 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 36853 preparing, 2646 copying back; 4310 tracked pages marked through another mapping; 
+guards: 796.73 ms in the handler, 10251 protect calls for 13598 pages, 10574 pages opened; 4815 tracked pages written (1800 of them the frame before too); change checks: 277.2 ms 
+asking for other mappings, 260.4 ms waiting for the guard lock; preparing: 585.8 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 73.7 ms, work 
+0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 2.4 ms, title memory 3.3 ms; heap texture uploads 109.9 ms, state preludes 2.0 ms, heap slots the title copied 82.5 ms (740864 
+slots), title threads waiting to write views 439.8 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1218 compared, 54.4 MB written back in 241.4 ms, 0 kept the 
+title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 204 saved; refreshes 
+under running work: 4 pages by bytes (0.01 MB written), 0.25 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.25, title-memory steps 0.00); 0 heap unordered ranges 
+handled as written; working set 19838 MB, 0 hard faults
+2026-11-29T17:07:39.536328Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 387.7 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 7.2, refresh with changes 0.8, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:07:45.748708Z  INFO victory_gpu::host: 0.7 fps, 1506.3 ms/frame (518.6 preparing: copies 370.3 ms 492.5 MB, textures 507.7 ms 374.7 
+MB; 1474.6 on the GPU; 523.4 copying back 0.0 MB), 5128 draws/frame, dropped 5 without a host pipeline (0 being made) and 0 indirect; 486 root-view slots/frame
+2026-11-29T17:07:45.758118Z  INFO victory_gpu::copystat: copies per frame: 21.5 submissions; 120 title copies 0.4 MB; 12219 refreshes 9340.0 MB, 0 
+skipped 0.0 MB; 109 runs 0.0 ms; 0 queries 0.00 ms, moves 66.49 ms, 210.05 MB unmapped; 92336 page faults; 5911 watches 609.76 ms, 6957.4 MB checked, 6450.0 MB unchanged; 276.5 
+fallbacks (116.0 ms); 1691 guard faults; textures 233.3 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 
+586.3 ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 76092 preparing, 6604 copying back; 3980 tracked pages marked through another mapping; 
+guards: 949.18 ms in the handler, 9947 protect calls for 14536 pages, 8786 pages opened; 4516 tracked pages written (2380 of them the frame before too); change checks: 323.0 ms 
+asking for other mappings, 190.3 ms waiting for the guard lock; preparing: 674.7 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 452.8 ms, work 
+0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 2.5 ms, title memory 16.5 ms; heap texture uploads 151.9 ms, state preludes 1.8 ms, heap slots the title copied 35.3 ms (488448 
+slots), title threads waiting to write views 301.4 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1312 compared, 61.4 MB written back in 169.4 ms, 0 kept the 
+title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 159 saved; refreshes 
+under running work: 4 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges 
+handled as written; working set 20280 MB, 1 hard faults
+2026-11-29T17:07:45.772727Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 477.1 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 10.2, refresh with changes 0.2, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:07:51.261057Z  INFO victory_gpu::host: 1.4 fps, 695.8 ms/frame (147.2 preparing: copies 108.4 ms 344.1 MB, textures 71.2 ms 95.3 MB; 
+1137.6 on the GPU; 130.6 copying back 0.0 MB), 2548 draws/frame, dropped 3 without a host pipeline (0 being made) and 0 indirect; 754 root-view slots/frame
+2026-11-29T17:07:51.281986Z  INFO victory_gpu::copystat: copies per frame: 22.2 submissions; 102 title copies 0.4 MB; 23899 refreshes 13895.0 MB, 0 
+skipped 0.0 MB; 124 runs 0.0 ms; 0 queries 0.00 ms, moves 66.03 ms, 181.69 MB unmapped; 121048 page faults; 4884 watches 115.04 ms, 7674.0 MB checked, 7225.2 MB unchanged; 267.5 
+fallbacks (89.6 ms); 1535 guard faults; textures 208.3 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 
+119.8 ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 67400 preparing, 11674 copying back; 7854 tracked pages marked through another 
+mapping; guards: 184.50 ms in the handler, 8426 protect calls for 14164 pages, 11634 pages opened; 6038 tracked pages written (2090 of them the frame before too); change checks: 
+64.0 ms asking for other mappings, 18.3 ms waiting for the guard lock; preparing: 175.1 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 57.1 ms, 
+work 0.0 ms, GPU writes 0.0 ms, textures 0.0 ms, heaps 2.8 ms, title memory 1.8 ms; heap texture uploads 80.9 ms, state preludes 2.1 ms, heap slots the title copied 34.8 ms (656043 
+slots), title threads waiting to write views 224.9 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1250 compared, 60.7 MB written back in 114.6 ms, 0 kept the 
+title's (0.0 armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 161 saved; refreshes 
+under running work: 1 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges 
+handled as written; working set 20077 MB, 0 hard faults
+2026-11-29T17:07:51.328018Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 454.4 ms waiting; first conflict: copy 0.7, fill 0.0, 
+refresh of an unchanged copy 9.7, refresh with changes 0.7, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:07:57.670386Z  INFO victory_gpu::host: 1.4 fps, 724.6 ms/frame (328.4 preparing: copies 369.1 ms 265.0 MB, textures 119.8 ms 77.8 MB; 
+831.0 on the GPU; 64.8 copying back 0.0 MB), 4366 draws/frame, dropped 2 without a host pipeline (0 being made) and 0 indirect; 1004 root-view slots/frame
+2026-11-29T17:07:57.677638Z  INFO victory_gpu::copystat: copies per frame: 19.7 submissions; 43 title copies 0.3 MB; 22587 refreshes 13531.9 MB, 0 
+skipped 0.0 MB; 118 runs 0.0 ms; 0 queries 0.00 ms, moves 41.77 ms, 120.37 MB unmapped; 29459 page faults; 5382 watches 122.96 ms, 7460.2 MB checked, 7129.8 MB unchanged; 236.9 
+fallbacks (51.4 ms); 1647 guard faults; textures 110.7 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 
+151.8 ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 23535 preparing, 611 copying back; 3233 tracked pages marked through another mapping; 
+guards: 218.15 ms in the handler, 7061 protect calls for 9802 pages, 9639 pages opened; 4147 tracked pages written (1688 of them the frame before too); change checks: 48.7 ms asking 
+for other mappings, 85.7 ms waiting for the guard lock; preparing: 171.3 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 84.1 ms, work 0.0 ms, 
+GPU writes 0.0 ms, textures 0.0 ms, heaps 2.9 ms, title memory 7.6 ms; heap texture uploads 89.8 ms, state preludes 1.8 ms, heap slots the title copied 51.7 ms (903168 slots), title 
+threads waiting to write views 219.1 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1169 compared, 55.8 MB written back in 116.8 ms, 0 kept the title's (0.0 
+armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 151 saved; refreshes under running 
+work: 2 pages by bytes (0.00 MB written), 0.14 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.14, title-memory steps 0.00); 0 heap unordered ranges handled as 
+written; working set 19390 MB, 0 hard faults
+2026-11-29T17:07:57.690769Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 393.6 ms waiting; first conflict: copy 1.0, fill 0.0, 
+refresh of an unchanged copy 7.0, refresh with changes 0.7, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:08:04.218364Z  INFO victory_gpu::host: 1.2 fps, 863.9 ms/frame (158.0 preparing: copies 98.4 ms 324.1 MB, textures 38.7 ms 51.2 MB; 
+1236.4 on the GPU; 282.0 copying back 0.0 MB), 4256 draws/frame, dropped 1 without a host pipeline (0 being made) and 0 indirect; 834 root-view slots/frame
+2026-11-29T17:08:04.224413Z  INFO victory_gpu::copystat: copies per frame: 21.2 submissions; 59 title copies 0.4 MB; 20697 refreshes 13390.3 MB, 0 
+skipped 0.0 MB; 114 runs 0.0 ms; 0 queries 0.00 ms, moves 32.58 ms, 55.54 MB unmapped; 15677 page faults; 4939 watches 88.22 ms, 6027.6 MB checked, 5735.7 MB unchanged; 118.6 
+fallbacks (24.7 ms); 1403 guard faults; textures 54.4 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 124.7 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 9136 preparing, 1208 copying back; 2538 tracked pages marked through another mapping; 
+guards: 167.54 ms in the handler, 6177 protect calls for 7402 pages, 6638 pages opened; 3143 tracked pages written (1710 of them the frame before too); change checks: 41.9 ms asking 
+for other mappings, 34.9 ms waiting for the guard lock; preparing: 126.5 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 98.3 ms, work 0.0 ms, 
+GPU writes 0.0 ms, textures 0.0 ms, heaps 2.5 ms, title memory 1.8 ms; heap texture uploads 55.5 ms, state preludes 1.6 ms, heap slots the title copied 49.6 ms (637440 slots), title 
+threads waiting to write views 193.8 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1223 compared, 59.1 MB written back in 133.1 ms, 0 kept the title's (0.0 
+armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 176 saved; refreshes under running 
+work: 3 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as 
+written; working set 18931 MB, 0 hard faults
+2026-11-29T17:08:04.236746Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 414.4 ms waiting; first conflict: copy 1.0, fill 0.0, 
+refresh of an unchanged copy 7.2, refresh with changes 0.5, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:08:10.286013Z  INFO victory_gpu::host: 1.4 fps, 718.6 ms/frame (244.8 preparing: copies 260.1 ms 258.7 MB, textures 61.5 ms 74.7 MB; 
+930.9 on the GPU; 177.5 copying back 0.0 MB), 4304 draws/frame, dropped 2 without a host pipeline (0 being made) and 0 indirect; 872 root-view slots/frame
+2026-11-29T17:08:10.290980Z  INFO victory_gpu::copystat: copies per frame: 21.4 submissions; 58 title copies 0.4 MB; 19931 refreshes 13579.2 MB, 0 
+skipped 0.0 MB; 113 runs 0.0 ms; 0 queries 0.00 ms, moves 30.43 ms, 33.76 MB unmapped; 12418 page faults; 4502 watches 44.41 ms, 4817.2 MB checked, 4534.2 MB unchanged; 87.8 
+fallbacks (22.5 ms); 1244 guard faults; textures 48.2 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 103.2 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 8826 preparing, 1873 copying back; 1573 tracked pages marked through another mapping; 
+guards: 125.93 ms in the handler, 5119 protect calls for 6164 pages, 4892 pages opened; 2332 tracked pages written (1509 of them the frame before too); change checks: 16.9 ms asking 
+for other mappings, 5.6 ms waiting for the guard lock; preparing: 79.4 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 66.2 ms, work 0.0 ms, GPU 
+writes 0.0 ms, textures 0.0 ms, heaps 2.5 ms, title memory 5.3 ms; heap texture uploads 34.5 ms, state preludes 1.6 ms, heap slots the title copied 35.4 ms (530176 slots), title 
+threads waiting to write views 208.5 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1065 compared, 48.8 MB written back in 183.4 ms, 0 kept the title's (0.0 
+armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 176 saved; refreshes under running 
+work: 1 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as 
+written; working set 18928 MB, 0 hard faults
+2026-11-29T17:08:10.302939Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 484.5 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 10.4, refresh with changes 0.2, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:08:15.937215Z  INFO victory_gpu::host: 1.5 fps, 680.9 ms/frame (131.4 preparing: copies 69.0 ms 262.3 MB, textures 52.6 ms 55.4 MB; 
+1009.9 on the GPU; 223.2 copying back 0.0 MB), 4180 draws/frame, dropped 3 without a host pipeline (0 being made) and 0 indirect; 988 root-view slots/frame
+2026-11-29T17:08:15.943270Z  INFO victory_gpu::copystat: copies per frame: 20.8 submissions; 56 title copies 0.4 MB; 21575 refreshes 13908.6 MB, 0 
+skipped 0.0 MB; 110 runs 0.0 ms; 0 queries 0.00 ms, moves 29.72 ms, 52.64 MB unmapped; 19488 page faults; 4472 watches 17.35 ms, 4888.7 MB checked, 4625.9 MB unchanged; 115.5 
+fallbacks (53.2 ms); 1254 guard faults; textures 76.8 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 26.9 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 13390 preparing, 1789 copying back; 1438 tracked pages marked through another mapping; 
+guards: 97.14 ms in the handler, 4520 protect calls for 5925 pages, 4520 pages opened; 2230 tracked pages written (1427 of them the frame before too); change checks: 5.3 ms asking 
+for other mappings, 5.7 ms waiting for the guard lock; preparing: 50.5 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 29.2 ms, work 0.0 ms, GPU 
+writes 0.0 ms, textures 0.0 ms, heaps 2.3 ms, title memory 1.9 ms; heap texture uploads 46.9 ms, state preludes 1.4 ms, heap slots the title copied 31.4 ms (556032 slots), title 
+threads waiting to write views 180.0 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1021 compared, 44.6 MB written back in 63.8 ms, 0 kept the title's (0.0 
+armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.0 first written unarmed, 0.0 changed untold, 0.0 other), 238 saved; refreshes under running 
+work: 2 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as 
+written; working set 19018 MB, 0 hard faults
+2026-11-29T17:08:15.954909Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 447.1 ms waiting; first conflict: copy 0.5, fill 0.0, 
+refresh of an unchanged copy 8.9, refresh with changes 0.5, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:08:22.206427Z  INFO victory_gpu::host: 1.4 fps, 717.6 ms/frame (232.3 preparing: copies 224.6 ms 251.1 MB, textures 36.3 ms 41.0 MB; 
+1037.7 on the GPU; 130.4 copying back 0.0 MB), 5214 draws/frame, dropped 3 without a host pipeline (0 being made) and 0 indirect; 1249 root-view slots/frame
+2026-11-29T17:08:22.212512Z  INFO victory_gpu::copystat: copies per frame: 21.5 submissions; 64 title copies 0.4 MB; 25624 refreshes 15659.8 MB, 0 
+skipped 0.0 MB; 112 runs 0.0 ms; 0 queries 0.00 ms, moves 33.31 ms, 47.76 MB unmapped; 22751 page faults; 4876 watches 45.46 ms, 4906.3 MB checked, 4631.8 MB unchanged; 159.8 
+fallbacks (45.5 ms); 1322 guard faults; textures 86.8 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 80.6 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 16821 preparing, 596 copying back; 1793 tracked pages marked through another mapping; 
+guards: 112.98 ms in the handler, 4781 protect calls for 6330 pages, 4930 pages opened; 2420 tracked pages written (1467 of them the frame before too); change checks: 27.2 ms asking 
+for other mappings, 33.8 ms waiting for the guard lock; preparing: 81.1 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 60.3 ms, work 0.0 ms, GPU 
+writes 0.0 ms, textures 0.0 ms, heaps 2.6 ms, title memory 3.9 ms; heap texture uploads 63.6 ms, state preludes 1.9 ms, heap slots the title copied 39.8 ms (604928 slots), title 
+threads waiting to write views 199.0 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 992 compared, 44.7 MB written back in 83.3 ms, 1 kept the title's (0.0 armed, 
+0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.9 first written unarmed, 0.0 changed untold, 0.0 other), 176 saved; refreshes under running work: 2 
+pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; 
+working set 18800 MB, 0 hard faults
+2026-11-29T17:08:22.224930Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 446.6 ms waiting; first conflict: copy 0.5, fill 0.0, 
+refresh of an unchanged copy 9.2, refresh with changes 0.4, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:08:27.408082Z  INFO victory_gpu::host: 1.1 fps, 875.7 ms/frame (130.0 preparing: copies 75.5 ms 276.2 MB, textures 40.5 ms 56.0 MB; 
+1303.3 on the GPU; 305.5 copying back 0.0 MB), 5686 draws/frame, dropped 3 without a host pipeline (0 being made) and 0 indirect; 1368 root-view slots/frame
+2026-11-29T17:08:27.412417Z  INFO victory_gpu::copystat: copies per frame: 22.5 submissions; 58 title copies 0.3 MB; 27633 refreshes 18441.3 MB, 0 
+skipped 0.0 MB; 119 runs 0.0 ms; 0 queries 0.00 ms, moves 35.99 ms, 41.74 MB unmapped; 19223 page faults; 4797 watches 62.83 ms, 4592.8 MB checked, 4291.8 MB unchanged; 129.0 
+fallbacks (40.0 ms); 1309 guard faults; textures 74.3 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 96.1 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 15119 preparing, 972 copying back; 1612 tracked pages marked through another mapping; 
+guards: 113.61 ms in the handler, 4792 protect calls for 6187 pages, 4808 pages opened; 2402 tracked pages written (1515 of them the frame before too); change checks: 20.7 ms asking 
+for other mappings, 7.7 ms waiting for the guard lock; preparing: 100.9 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 80.5 ms, work 0.0 ms, GPU 
+writes 0.0 ms, textures 0.0 ms, heaps 2.5 ms, title memory 1.7 ms; heap texture uploads 49.7 ms, state preludes 1.9 ms, heap slots the title copied 42.0 ms (613035 slots), title 
+threads waiting to write views 179.7 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1022 compared, 46.3 MB written back in 106.5 ms, 1 kept the title's (0.2 
+armed, 0.2 declared, 0.0 written by other running work; nothing saved as 0.2 retaken, 1.0 first written unarmed, 0.0 changed untold, 0.0 other), 228 saved; refreshes under running 
+work: 3 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as 
+written; working set 18762 MB, 0 hard faults
+2026-11-29T17:08:27.423933Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 467.4 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 10.2, refresh with changes 0.0, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:08:33.257629Z  INFO victory_gpu::host: 1.6 fps, 644.0 ms/frame (172.4 preparing: copies 118.8 ms 233.0 MB, textures 14.6 ms 16.2 MB; 
+1250.3 on the GPU; 162.9 copying back 0.0 MB), 5696 draws/frame, dropped 3 without a host pipeline (0 being made) and 0 indirect; 1206 root-view slots/frame
+2026-11-29T17:08:33.262508Z  INFO victory_gpu::copystat: copies per frame: 24.1 submissions; 31 title copies 0.3 MB; 25089 refreshes 17869.0 MB, 0 
+skipped 0.0 MB; 120 runs 0.0 ms; 0 queries 0.00 ms, moves 23.46 ms, 11.81 MB unmapped; 3668 page faults; 4324 watches 22.75 ms, 4000.1 MB checked, 3770.0 MB unchanged; 29.0 
+fallbacks (6.7 ms); 1267 guard faults; textures 15.6 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 78.8 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 2806 preparing, 198 copying back; 1040 tracked pages marked through another mapping; guards: 
+99.06 ms in the handler, 4322 protect calls for 5043 pages, 4632 pages opened; 2160 tracked pages written (1515 of them the frame before too); change checks: 4.1 ms asking for other 
+mappings, 4.7 ms waiting for the guard lock; preparing: 51.9 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 28.3 ms, work 0.0 ms, GPU writes 0.0 
+ms, textures 0.0 ms, heaps 2.4 ms, title memory 2.1 ms; heap texture uploads 22.4 ms, state preludes 2.0 ms, heap slots the title copied 36.0 ms (555776 slots), title threads 
+waiting to write views 154.1 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1053 compared, 45.9 MB written back in 173.5 ms, 1 kept the title's (0.0 armed, 0.0 
+declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 1.0 first written unarmed, 0.0 changed untold, 0.0 other), 193 saved; refreshes under running work: 1 
+pages by bytes (0.00 MB written), 0.12 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.12, title-memory steps 0.00); 0 heap unordered ranges handled as written; 
+working set 18679 MB, 0 hard faults
+2026-11-29T17:08:33.275273Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 473.1 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 11.0, refresh with changes 0.5, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:08:39.463815Z  INFO victory_gpu::host: 1.5 fps, 687.9 ms/frame (118.6 preparing: copies 62.6 ms 224.7 MB, textures 10.5 ms 13.0 MB; 
+1223.3 on the GPU; 156.0 copying back 0.0 MB), 5902 draws/frame, dropped 3 without a host pipeline (0 being made) and 0 indirect; 1284 root-view slots/frame
+2026-11-29T17:08:39.468544Z  INFO victory_gpu::copystat: copies per frame: 25.5 submissions; 31 title copies 0.3 MB; 26832 refreshes 19274.2 MB, 0 
+skipped 0.0 MB; 122 runs 0.0 ms; 0 queries 0.00 ms, moves 23.73 ms, 12.77 MB unmapped; 3631 page faults; 4534 watches 13.70 ms, 3965.9 MB checked, 3730.9 MB unchanged; 43.0 
+fallbacks (9.0 ms); 1214 guard faults; textures 21.3 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 59.2 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 2980 preparing, 180 copying back; 1095 tracked pages marked through another mapping; guards: 
+100.18 ms in the handler, 4474 protect calls for 5149 pages, 4683 pages opened; 2235 tracked pages written (1583 of them the frame before too); change checks: 4.1 ms asking for 
+other mappings, 4.0 ms waiting for the guard lock; preparing: 43.0 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 25.0 ms, work 0.0 ms, GPU 
+writes 0.0 ms, textures 0.0 ms, heaps 2.5 ms, title memory 1.9 ms; heap texture uploads 27.3 ms, state preludes 1.9 ms, heap slots the title copied 35.8 ms (551424 slots), title 
+threads waiting to write views 169.4 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1140 compared, 50.9 MB written back in 159.6 ms, 1 kept the title's (0.4 
+armed, 0.4 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 1.0 first written unarmed, 0.0 changed untold, 0.4 other), 235 saved; refreshes under running 
+work: 2 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as 
+written; working set 18634 MB, 0 hard faults
+2026-11-29T17:08:39.479923Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 504.9 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 12.6, refresh with changes 0.8, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:08:45.846199Z  INFO victory_gpu::host: 1.3 fps, 769.4 ms/frame (99.4 preparing: copies 58.0 ms 214.5 MB, textures 8.3 ms 12.4 MB; 
+1350.9 on the GPU; 246.1 copying back 0.0 MB), 5426 draws/frame, dropped 2 without a host pipeline (0 being made) and 0 indirect; 1232 root-view slots/frame
+2026-11-29T17:08:45.851036Z  INFO victory_gpu::copystat: copies per frame: 25.5 submissions; 32 title copies 0.3 MB; 25765 refreshes 18866.6 MB, 0 
+skipped 0.0 MB; 124 runs 0.0 ms; 0 queries 0.00 ms, moves 23.04 ms, 21.15 MB unmapped; 7758 page faults; 4144 watches 11.21 ms, 3657.4 MB checked, 3436.5 MB unchanged; 62.4 
+fallbacks (19.9 ms); 1092 guard faults; textures 37.3 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 83.3 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 6969 preparing, 388 copying back; 965 tracked pages marked through another mapping; guards: 
+95.34 ms in the handler, 4161 protect calls for 4951 pages, 4260 pages opened; 2055 tracked pages written (1488 of them the frame before too); change checks: 3.6 ms asking for other 
+mappings, 2.8 ms waiting for the guard lock; preparing: 38.4 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 22.2 ms, work 0.0 ms, GPU writes 0.0 
+ms, textures 0.0 ms, heaps 2.4 ms, title memory 1.9 ms; heap texture uploads 33.4 ms, state preludes 1.8 ms, heap slots the title copied 33.4 ms (448256 slots), title threads 
+waiting to write views 142.1 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1108 compared, 49.1 MB written back in 186.3 ms, 1 kept the title's (0.4 armed, 0.4 
+declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 1.0 first written unarmed, 0.0 changed untold, 0.4 other), 235 saved; refreshes under running work: 2 
+pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; 
+working set 18689 MB, 0 hard faults
+2026-11-29T17:08:45.865015Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 513.5 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 12.1, refresh with changes 0.9, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:08:51.227231Z  INFO victory_gpu::host: 1.5 fps, 669.9 ms/frame (96.9 preparing: copies 60.1 ms 213.7 MB, textures 1.3 ms 1.4 MB; 
+1112.5 on the GPU; 238.5 copying back 0.0 MB), 4544 draws/frame, dropped 1 without a host pipeline (0 being made) and 0 indirect; 1062 root-view slots/frame
+2026-11-29T17:08:51.232176Z  INFO victory_gpu::copystat: copies per frame: 25.0 submissions; 31 title copies 0.3 MB; 22384 refreshes 17554.6 MB, 0 
+skipped 0.0 MB; 121 runs 0.0 ms; 0 queries 0.00 ms, moves 22.79 ms, 4.75 MB unmapped; 7386 page faults; 4082 watches 39.01 ms, 4047.3 MB checked, 3828.4 MB unchanged; 13.2 fallbacks 
+(4.1 ms); 1112 guard faults; textures 11.6 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 95.2 ms; copied 
+whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 6692 preparing, 142 copying back; 996 tracked pages marked through another mapping; guards: 118.55 ms 
+in the handler, 3922 protect calls for 4503 pages, 4004 pages opened; 1906 tracked pages written (1380 of them the frame before too); change checks: 7.2 ms asking for other 
+mappings, 8.4 ms waiting for the guard lock; preparing: 66.8 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 39.6 ms, work 0.0 ms, GPU writes 0.0 
+ms, textures 0.0 ms, heaps 2.4 ms, title memory 3.2 ms; heap texture uploads 23.0 ms, state preludes 1.7 ms, heap slots the title copied 33.0 ms (459776 slots), title threads 
+waiting to write views 148.8 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 1010 compared, 42.3 MB written back in 159.0 ms, 3 kept the title's (2.0 armed, 2.0 
+declared, 0.2 written by other running work; nothing saved as 0.0 retaken, 1.0 first written unarmed, 0.0 changed untold, 2.0 other), 212 saved; refreshes under running work: 1 
+pages by bytes (0.00 MB written), 0.12 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.12, title-memory steps 0.00); 0 heap unordered ranges handled as written; 
+working set 18720 MB, 0 hard faults
+2026-11-29T17:08:51.245833Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 370.4 ms waiting; first conflict: copy 0.1, fill 0.0, 
+refresh of an unchanged copy 10.8, refresh with changes 1.1, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:08:57.463880Z  INFO victory_gpu::host: 1.6 fps, 628.4 ms/frame (100.0 preparing: copies 56.2 ms 223.7 MB, textures 16.6 ms 13.8 MB; 
+1112.7 on the GPU; 234.0 copying back 0.0 MB), 4462 draws/frame, dropped 2 without a host pipeline (0 being made) and 0 indirect; 813 root-view slots/frame
+2026-11-29T17:08:57.468876Z  INFO victory_gpu::copystat: copies per frame: 23.2 submissions; 32 title copies 0.3 MB; 17941 refreshes 15352.6 MB, 0 
+skipped 0.0 MB; 118 runs 0.0 ms; 0 queries 0.00 ms, moves 22.39 ms, 5.37 MB unmapped; 6070 page faults; 4034 watches 121.64 ms, 4554.0 MB checked, 4333.8 MB unchanged; 10.0 
+fallbacks (3.9 ms); 1130 guard faults; textures 7.5 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 131.5 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 4574 preparing, 493 copying back; 1000 tracked pages marked through another mapping; guards: 
+153.12 ms in the handler, 3884 protect calls for 4460 pages, 3914 pages opened; 1865 tracked pages written (1296 of them the frame before too); change checks: 46.2 ms asking for 
+other mappings, 14.7 ms waiting for the guard lock; preparing: 149.4 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 112.3 ms, work 0.0 ms, GPU 
+writes 0.0 ms, textures 0.0 ms, heaps 2.3 ms, title memory 4.1 ms; heap texture uploads 19.2 ms, state preludes 1.6 ms, heap slots the title copied 28.7 ms (480666 slots), title 
+threads waiting to write views 166.7 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 955 compared, 38.0 MB written back in 107.0 ms, 4 kept the title's (3.1 
+armed, 3.1 declared, 0.8 written by other running work; nothing saved as 0.0 retaken, 1.0 first written unarmed, 0.0 changed untold, 3.1 other), 234 saved; refreshes under running 
+work: 2 pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as 
+written; working set 18710 MB, 0 hard faults
+2026-11-29T17:08:57.482611Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 264.5 ms waiting; first conflict: copy 0.2, fill 0.0, 
+refresh of an unchanged copy 9.6, refresh with changes 0.9, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:09:03.572137Z  INFO victory_gpu::host: 1.7 fps, 576.4 ms/frame (186.6 preparing: copies 264.0 ms 211.9 MB, textures 3.6 ms 5.2 MB; 
+932.0 on the GPU; 143.4 copying back 0.0 MB), 3152 draws/frame, dropped 2 without a host pipeline (0 being made) and 0 indirect; 606 root-view slots/frame
+2026-11-29T17:09:03.577460Z  INFO victory_gpu::copystat: copies per frame: 23.3 submissions; 31 title copies 0.3 MB; 14850 refreshes 13527.3 MB, 0 
+skipped 0.0 MB; 116 runs 0.0 ms; 0 queries 0.00 ms, moves 21.41 ms, 6.91 MB unmapped; 4156 page faults; 3779 watches 88.10 ms, 4064.9 MB checked, 3848.3 MB unchanged; 12.1 fallbacks 
+(4.1 ms); 1035 guard faults; textures 8.0 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 113.2 ms; copied 
+whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 2832 preparing, 585 copying back; 940 tracked pages marked through another mapping; guards: 203.31 ms 
+in the handler, 3707 protect calls for 4262 pages, 3746 pages opened; 1795 tracked pages written (1290 of them the frame before too); change checks: 26.3 ms asking for other 
+mappings, 14.7 ms waiting for the guard lock; preparing: 114.5 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 81.9 ms, work 0.0 ms, GPU writes 
+0.0 ms, textures 0.0 ms, heaps 2.1 ms, title memory 2.0 ms; heap texture uploads 17.7 ms, state preludes 1.5 ms, heap slots the title copied 28.5 ms (452813 slots), title threads 
+waiting to write views 203.0 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 933 compared, 36.1 MB written back in 132.5 ms, 4 kept the title's (3.5 armed, 3.5 
+declared, 0.9 written by other running work; nothing saved as 0.0 retaken, 1.0 first written unarmed, 0.0 changed untold, 3.5 other), 231 saved; refreshes under running work: 4 
+pages by bytes (0.00 MB written), 0.00 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.00, title-memory steps 0.00); 0 heap unordered ranges handled as written; 
+working set 18711 MB, 0 hard faults
+2026-11-29T17:09:03.591009Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 253.6 ms waiting; first conflict: copy 0.8, fill 0.0, 
+refresh of an unchanged copy 8.6, refresh with changes 0.4, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:09:09.489696Z  INFO victory_gpu::host: 1.7 fps, 574.5 ms/frame (286.8 preparing: copies 399.2 ms 211.1 MB, textures 18.4 ms 7.1 MB; 
+1141.2 on the GPU; 43.3 copying back 0.0 MB), 3764 draws/frame, dropped 1 without a host pipeline (0 being made) and 0 indirect; 690 root-view slots/frame
+2026-11-29T17:09:09.495925Z  INFO victory_gpu::copystat: copies per frame: 23.0 submissions; 30 title copies 0.3 MB; 15321 refreshes 13706.2 MB, 0 
+skipped 0.0 MB; 115 runs 0.0 ms; 0 queries 0.00 ms, moves 21.98 ms, 7.63 MB unmapped; 8826 page faults; 3651 watches 147.99 ms, 4001.4 MB checked, 3785.7 MB unchanged; 12.5 
+fallbacks (4.1 ms); 1070 guard faults; textures 8.2 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 141.6 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 6993 preparing, 1112 copying back; 1001 tracked pages marked through another mapping; 
+guards: 239.15 ms in the handler, 3687 protect calls for 4283 pages, 3767 pages opened; 1844 tracked pages written (1273 of them the frame before too); change checks: 41.1 ms asking 
+for other mappings, 27.3 ms waiting for the guard lock; preparing: 174.6 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 128.2 ms, work 0.0 ms, 
+GPU writes 0.0 ms, textures 0.0 ms, heaps 2.3 ms, title memory 3.7 ms; heap texture uploads 20.5 ms, state preludes 1.4 ms, heap slots the title copied 38.9 ms (441344 slots), title 
+threads waiting to write views 238.7 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 931 compared, 35.8 MB written back in 66.8 ms, 2 kept the title's (1.3 armed, 
+1.3 declared, 0.3 written by other running work; nothing saved as 0.0 retaken, 1.0 first written unarmed, 0.0 changed untold, 1.3 other), 180 saved; refreshes under running work: 2 
+pages by bytes (0.00 MB written), 0.10 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.10, title-memory steps 0.00); 0 heap unordered ranges handled as written; 
+working set 18832 MB, 0 hard faults
+2026-11-29T17:09:09.511608Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 156.9 ms waiting; first conflict: copy 0.5, fill 0.0, 
+refresh of an unchanged copy 8.8, refresh with changes 0.8, shaders writing 0.0, title-visible run 0.0
+2026-11-29T17:09:15.482081Z  INFO victory_gpu::host: 1.5 fps, 672.3 ms/frame (147.6 preparing: copies 108.1 ms 213.2 MB, textures 42.8 ms 36.6 MB; 
+1350.0 on the GPU; 244.5 copying back 0.0 MB), 5517 draws/frame, dropped 1 without a host pipeline (0 being made) and 0 indirect; 818 root-view slots/frame
+2026-11-29T17:09:15.487715Z  INFO victory_gpu::copystat: copies per frame: 23.0 submissions; 32 title copies 0.3 MB; 17279 refreshes 14736.8 MB, 0 
+skipped 0.0 MB; 117 runs 0.0 ms; 0 queries 0.00 ms, moves 22.37 ms, 10.30 MB unmapped; 4747 page faults; 3524 watches 21.02 ms, 3988.0 MB checked, 3774.3 MB unchanged; 24.7 
+fallbacks (7.4 ms); 1106 guard faults; textures 13.8 MB watched and changed, 0.0 MB hashed, 0.0 MB of them changed; watch time: kernel 0.0 ms, view queries 0.0 ms, protecting 89.1 
+ms; copied whole (not tracked) 0.0 MB in 0.0 ms; snapshots 0.0 MB in 0.0 ms; page faults 3890 preparing, 196 copying back; 879 tracked pages marked through another mapping; guards: 
+104.66 ms in the handler, 3638 protect calls for 4264 pages, 3766 pages opened; 1798 tracked pages written (1283 of them the frame before too); change checks: 3.2 ms asking for 
+other mappings, 3.9 ms waiting for the guard lock; preparing: 47.7 ms in refresh batches, steps (each with the batch it flushes): refresh 0.0 ms, copy 21.8 ms, work 0.0 ms, GPU 
+writes 0.0 ms, textures 0.0 ms, heaps 2.2 ms, title memory 2.2 ms; heap texture uploads 17.6 ms, state preludes 1.5 ms, heap slots the title copied 26.8 ms (462643 slots), title 
+threads waiting to write views 141.4 ms; copying back compared 0.0 MB          in 0.0 ms; marked pages: 936 compared, 36.7 MB written back in 191.7 ms, 1 kept the title's (0.0 
+armed, 0.0 declared, 0.0 written by other running work; nothing saved as 0.0 retaken, 0.6 first written unarmed, 0.0 changed untold, 0.0 other), 206 saved; refreshes under running 
+work: 3 pages by bytes (0.00 MB written), 0.20 pages whole (0.00 stale; asked by refresh steps 0.00, heap steps 0.20, title-memory steps 0.10); 0 heap unordered ranges handled as 
+written; working set 18843 MB, 0 hard faults
+2026-11-29T17:09:15.501553Z  INFO victory_gpu::host: waits for work sent ahead, per frame: 346.2 ms waiting; first conflict: copy 0.0, fill 0.0, 
+refresh of an unchanged copy 8.6, refresh with changes 1.5, shaders writing 0.0, title-visible run 0.0

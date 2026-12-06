@@ -1,0 +1,11 @@
+﻿
+Created by Infinity-Box (c) Chinese Miracle II (c) 2016
+Device Brand   : CalltabV7inch
+Device Model   : CalltabV7inch
+Device CPU     : sp5735c2ea
+Device IntName : CalltabV7inch
+Device Version : 4.4.2
+Device Compile : 07/03/2016 6:13:51 AM
+Device Project : CalltabV7inch_user_20160307
+Device ExtInfo : CalltabV7inch
+
